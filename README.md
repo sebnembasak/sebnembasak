@@ -114,3 +114,19 @@ Yetkilendirme, dış sistem entegrasyonları ve RabbitMQ ile olay tabanlı ileti
 
 Uzay verisini kullanılabilir yazılıma dönüştürüyorum. Yörünge hesabı, çarpışma taraması, yer istasyonu planlama ve uydu görüntüsü analizi için araçlar geliştirdim. ASTM ayrıca uyduların görev türünü sınıflandırıyor, olağan dışı olanları işaretliyor ve atmosfere düşme riskini hesaplıyor.
 </details>
+
+## Projeler · Projects
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/sebnembasak/astm-prototype"><img src="assets/astm.png" alt="ASTM" width="100%"></a></td>
+<td width="50%"><img src="assets/terrascope.png" alt="TerraScope" width="100%"></td>
+</tr>
+<tr>
+<td width="50%"><img src="assets/vo-devlog.png" alt="VO Devlog" width="100%"></td>
+<td width="50%"><img src="assets/athanor.png" alt="Athanor" width="100%"></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/sebnembasak/wa-rescue"><img src="assets/warescue.png" alt="warescue" width="100%"></a></td>
+<td width="50%"><img src="assets/delta.png" alt="Delta" width="100%"></td>
+</tr>
+</table>
