@@ -116,10 +116,14 @@ Uzay verisini kullanılabilir yazılıma dönüştürüyorum. Yörünge hesabı,
 </details>
 
 ## Projeler · Projects
+
+Görsellere tıklayarak proje demolarına ulaşabilirsiniz.
+You can access the project demos by clicking on the images.
+
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/sebnembasak/astm-prototype"><img src="assets/astm.png" alt="ASTM" width="100%"></a></td>
-<td width="50%"><img src="assets/terrascope.png" alt="TerraScope" width="100%"></td>
+<td width="50%"><a href="https://astm-prototype.onrender.com/"><img src="assets/astm.png" alt="ASTM" width="100%"></a></td>
+<td width="50%"><a href="https://terrascope-9ys6.onrender.com/"><img src="assets/terrascope.png" alt="TerraScope" width="100%"></td>
 </tr>
 <tr>
 <td width="50%"><img src="assets/vo-devlog.png" alt="VO Devlog" width="100%"></td>
