@@ -117,7 +117,8 @@ Uzay verisini kullanılabilir yazılıma dönüştürüyorum. Yörünge hesabı,
 
 ## Projeler · Projects
 
-Görsellere tıklayarak proje demolarına ulaşabilirsiniz.
+Görsellere tıklayarak proje demolarına ulaşabilirsiniz. 
+
 You can access the project demos by clicking on the images.
 
 <table>
